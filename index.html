@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ranks Viewer</title>
+    <link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+    <div class="page-shell">
+        <main class="content-grid">
+            <section class="card table-card">
+                <div class="section-heading">
+                    <input id="search-input" class="search-input" type="search" placeholder="Search players">
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead id="header-row">
+                            <tr>
+                                <th class="rank-column"><button type="button" class="sort-button" data-sort-key="Rank">Rank <span class="sort-indicator"></span></button></th>
+                                <th><button type="button" class="sort-button" data-sort-key="PlayerName">Player <span class="sort-indicator"></span></button></th>
+                                <th class="score-column"><button type="button" class="sort-button" data-sort-key="TotalScore">Score <span class="sort-indicator"></span></button></th>
+                                <th class="kills-column"><button type="button" class="sort-button" data-sort-key="TotalKills">Kills <span class="sort-indicator"></span></button></th>
+                                <th class="deaths-column"><button type="button" class="sort-button" data-sort-key="TotalDeaths">Deaths <span class="sort-indicator"></span></button></th>
+                                <th class="kd-column"><button type="button" class="sort-button" data-sort-key="TotalKD">KD <span class="sort-indicator"></span></button></th>
+                            </tr>
+                        </thead>
+                        <tbody id="players-table-body"></tbody>
+                    </table>
+                </div>
+                <div class="pagination">
+                    <button type="button" id="prev-page" class="pagination-button">Previous</button>
+                    <span id="page-info" class="pagination-info"></span>
+                    <button type="button" id="next-page" class="pagination-button">Next</button>
+                </div>
+            </section>
+        </main>
+
+    </div>
+
+    <script src="app.js?v=10"></script>
+</body>
+</html>
